@@ -1,5 +1,82 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1073/pnas.2600085123
+  title: Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry
+  authors:
+  - Heather H. Kim
+  - Wiley Wolfe
+  - Eleanor Lawrence
+  - Scott C. Doney
+  - Mary Ann Moran
+  - Mara A. Freilich
+  - Arianna I. Krinos
+  - Mica Yang
+  - Markus W. Covert
+  - Rogier Braakman
+  - Helen Scott
+  - "Daniel Segr\xE8"
+  - Elena Litchman
+  - J. L. Weissman
+  - Eran Agmon
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2026-12-04'
+  link: https://doi.org/hcv97b
+  orcid: 0000-0001-9767-8392
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41467-026-78712-5
+  title: Global environmental genomics reveals vast uncultivated protist diversity
+    and taxonomic blind spots
+  authors:
+  - "Miguel F. Romero-Guti\xE9rrez"
+  - Arianna I. Krinos
+  - Xyrus Maurer-Alcala
+  - John A. Burns
+  - Ramunas Stepanauskas
+  - Tanja Woyke
+  - Frederik Schulz
+  publisher: Nature Communications
+  date: '2026-11-10'
+  link: https://doi.org/hcskst
+  orcid: 0000-0001-9767-8392
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1002/lob.70074
+  title: 'The Culturing Crisis: Why Aquatic Microbiology Needs More than Sequences'
+  authors:
+  - Emily N. Hallett
+  - Arianna I. Krinos
+  - Brittany N. Zepernick
+  - Heather L. Wander
+  - "Ewaldo Leit\xE3o"
+  - Andrian Gajigan
+  - Anika Happe
+  publisher: Limnology and Oceanography Bulletin
+  date: '2026-11-05'
+  link: https://doi.org/hcrv3b
+  orcid: 0000-0001-9767-8392
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.celrep.2026.117991
+  title: Heat stress drives increases in phytoplankton cell size in future oligotrophic
+    oceans
+  authors:
+  - Suzana G. Leles
+  - Lara Breithaupt
+  - Arianna Krinos
+  - Harriet Alexander
+  - Holly V. Moeller
+  - Lana Flanjak
+  - "Charlotte Laufk\xF6tter"
+  - Elena Litchman
+  - "Mar\xEDa Aranguren-Gassis"
+  - Naomi M. Levine
+  publisher: Cell Reports
+  date: '2026-09-01'
+  link: https://doi.org/hcksb2
+  orcid: 0000-0001-9767-8392
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.64898/2026.01.13.699386
   title: Nutrient response strategies drive coastal range shifts of phytoplankton
     taxa
@@ -96,7 +173,8 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1101/2025.06.22.660956
-  title: New niches for larger phytoplankton in a warmer, more resource-limited ocean
+  title: Heat stress drives increases in phytoplankton cell size in future oligotrophic
+    oceans
   authors:
   - Suzana G. Leles
   - Lara Breithaupt
